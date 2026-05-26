@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MainCrafts — Build Smarter</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#0b1020" />
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="logo-anim">MAINCRAFTS</div>
+  </div>
+
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="#">MAINCRAFTS</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li class="dropdown">
+          <a href="#services">Services <i class="fa-solid fa-caret-down"></i></a>
+          <div class="dropdown-menu">
+            <a href="#web">Web Development</a>
+            <a href="#uiux">UI/UX Design</a>
+            <a href="#ai">AI Solutions</a>
+            <a href="#cloud">Cloud Integration</a>
+          </div>
+        </li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a class="btn ghost" href="#get-started">Get Started</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <canvas id="particles"></canvas>
+      <div class="hero-inner container">
+        <div class="hero-left">
+          <h1 class="headline">
+            <span class="headline-anim">Build Smarter</span>
+            <span class="accent">with MainCrafts</span>
+          </h1>
+          <p class="sub">Transform your ideas into scalable digital experiences with next-generation technology.</p>
+          <div class="hero-ctas">
+            <a id="get-started" class="btn primary" href="#features">Get Started</a>
+            <a class="btn outline" href="#" id="watch-demo"><i class="fa-solid fa-play"></i> Watch Demo</a>
+          </div>
+          <div class="trust">
+            <span>Trusted by</span>
+            <div class="trust-logos">
+              <div class="pill">Aurora</div>
+              <div class="pill">Nebula</div>
+              <div class="pill">Quanta</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="mockup-wrap">
+            <div class="mockup floating">
+              <svg viewBox="0 0 800 520" preserveAspectRatio="xMidYMid meet">
+                <defs>
+                  <linearGradient id="g1" x1="0" x2="1">
+                    <stop offset="0%" stop-color="transparent"/>
+                    <stop offset="100%" stop-color="transparent"/>
+                  </linearGradient>
+                </defs>
+                <!-- Outer neon frame only; inner panels removed so image shows through -->
+                <rect x="12" y="12" width="776" height="496" rx="18" fill="none" stroke="url(#g1)" stroke-width="4"/>
+                <rect x="18" y="18" width="764" height="484" rx="14" fill="none" stroke="rgba(255,255,255,0.02)" stroke-width="1"/>
+              </svg>
+                <img class="mockup-img" src="images/vasant.jpg.jpeg" alt="vasant mockup image" />
+            </div>
+            <div class="glow-orb"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features container">
+      <h2 class="section-title">Features</h2>
+      <div class="feature-grid">
+        <article class="card glass">
+          <i class="fa-solid fa-bolt icon"></i>
+          <h3>Lightning Fast</h3>
+          <p>Blazing performance, optimized builds, and instant interactions.</p>
+        </article>
+        <article class="card glass">
+          <i class="fa-solid fa-mobile-screen-button icon"></i>
+          <h3>Fully Responsive</h3>
+          <p>Pixel-perfect layouts across devices with adaptive UI components.</p>
+        </article>
+        <article class="card glass">
+          <i class="fa-solid fa-robot icon"></i>
+          <h3>AI Powered</h3>
+          <p>Smart automation, personalization, and predictive tooling built-in.</p>
+        </article>
+        <article class="card glass">
+          <i class="fa-solid fa-cloud-arrow-up icon"></i>
+          <h3>Highly Scalable</h3>
+          <p>Scale seamlessly with modern cloud and microservices architecture.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <i class="fa-solid fa-code"></i>
+            <h4>Web Development</h4>
+            <p>Modern web apps, APIs, and integrations with robust engineering.</p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-pencil-ruler"></i>
+            <h4>UI/UX Design</h4>
+            <p>Design systems, pixel-perfect interfaces, and delightful experiences.</p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-brain"></i>
+            <h4>AI Solutions</h4>
+            <p>Custom ML pipelines, embeddings, and intelligent product features.</p>
+          </div>
+          <div class="service-card">
+            <i class="fa-solid fa-server"></i>
+            <h4>Cloud Integration</h4>
+            <p>Secure, scalable cloud infra and CI/CD automation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials container">
+      <h2 class="section-title">What founders say</h2>
+      <div class="carousel" id="testimonial-carousel">
+        <div class="tcard glass active">
+          <div class="meta"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect rx='32' width='64' height='64' fill='%2387f'/></svg>" alt="avatar"/></div>
+          <p class="quote">"MainCrafts turned our idea into a breathtaking product in weeks. The team is elite."</p>
+          <div class="who">— Alex Morgan, Founder</div>
+        </div>
+        <div class="tcard glass">
+          <div class="meta"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect rx='32' width='64' height='64' fill='%23a7f'/></svg>" alt="avatar"/></div>
+          <p class="quote">"A design-first approach that felt cinematic and premium. Highly recommended."</p>
+          <div class="who">— Priya Shah, CEO</div>
+        </div>
+        <div class="tcard glass">
+          <div class="meta"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64'><rect rx='32' width='64' height='64' fill='%23f87'/></svg>" alt="avatar"/></div>
+          <p class="quote">"Performance and scalability delivered exactly when we needed it."</p>
+          <div class="who">— Mark Lee, CTO</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta container">
+      <div class="cta-panel glass">
+        <h2>Ready to Build the Future?</h2>
+        <a class="btn primary large" href="#contact">Apply Now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="ft-left">© 2026 MainCrafts</div>
+      <div class="ft-center">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="ft-right social">
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
